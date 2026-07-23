@@ -1,0 +1,3 @@
+MATLAB R2021a or newer recommended.
+No external MATLAB toolboxes are required for the core scripts.
+

@@ -1,0 +1,16 @@
+.DS_Store
+._*
+*.asv
+*.m~
+
+*.pdf
+*.docx
+*.pptx
+*.zip
+*.7z
+
+figures/
+results/
+outputs/
+*.mat
+
